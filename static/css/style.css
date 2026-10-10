@@ -239,6 +239,9 @@ input[type="file"] { display: none; }
 .decoded-label { font-size: 0.75rem; color: #888; text-transform: uppercase; letter-spacing: 0.5px; }
 .decoded-value { font-size: 1.1rem; font-weight: bold; color: #f0c040; }
 .decoded-value .invalid { color: #e94560; }
+.ref-val { font-family: monospace; color: #f0c040; white-space: nowrap; }
+.ref-val .invalid { color: #e94560; }
+.ref-arrow, .ref-note { color: #888; }
 
 /* Konica Minolta: sample-file dropdown + its metadata line. */
 .konica-select {

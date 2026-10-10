@@ -63,6 +63,7 @@ const KONICA_MODEL_TABLE = {
   5:   { year: 2003, models: ['Magicolor 2300DL', 'Epson AcuLaser C900', 'Epson AcuLaser C1900'] },
   7:   { year: 2003, models: ['Minolta-QMS Magicolor 7300'] },
   14:  { year: 2004, models: ['Konica Minolta Bizhub C350'] },
+  16:  { year: 2004, models: ['Konica Minolta Magicolor 5430 DL'] },
   18:  { year: 2005, models: ['Konica Minolta Bizhub C252'] },
   19:  { year: 2005, models: ['Konica Minolta Magicolor 2430DL'] },
   36:  { year: 2008, models: ['Konica Minolta Magicolor 8650'] },
@@ -287,6 +288,8 @@ const KONICA_NEW_MODELS = [
   { serial: 'AA7N', sub: 1, make: 'bizhub', model: 'C650i', color: 'Color', year: '2/2020' },
   { serial: 'AA7P', sub: 7, make: 'bizhub', model: 'C550i', color: 'Color', year: '2/2020' },
   { serial: 'AA7R', sub: 7, make: 'bizhub', model: 'C450i', color: 'Color', year: '1/2020' },
+  // Not in Donovan's table; from DFD-0176 (label AccurioPrint C3070L) decoding to AAC4.
+  { serial: 'AAC4', sub: 1, make: 'AccurioPrint', model: 'C3070L', color: 'Color', year: null },
   { serial: 'AAFN', sub: 1, make: 'bizhub', model: '3622', color: 'BW', year: '6/2018' },
   { serial: 'AAJN', sub: 1, make: 'bizhub', model: 'C4050i', color: 'Color', year: '6/2019' },
   { serial: 'AAJP', sub: 1, make: 'bizhub', model: 'C3320i', color: 'Color', year: null },

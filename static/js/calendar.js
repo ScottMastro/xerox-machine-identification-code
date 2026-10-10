@@ -31,7 +31,7 @@ function handleCalendarUpload(event) {
       const g = parseGridFromText(text);
       if (!g) { errors++; return; }
       const d = decodeGridData(g);
-      if (d.month < 1 || d.month > 12 || d.day < 1 || d.day > 31) { errors++; return; }
+      if (d.year === null || d.month < 1 || d.month > 12 || d.day < 1 || d.day > 31) { errors++; return; }
       const pad = n => String(n).padStart(2, '0');
       const dateKey = d.year + '-' + pad(d.month) + '-' + pad(d.day);
       const entry = { filename: name, serial: d.serial, hour: d.hour, minute: d.minute, dateKey };
